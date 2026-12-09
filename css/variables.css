@@ -1,0 +1,52 @@
+:root {
+  color-scheme: light;
+  /* BluePulse Palette */
+  --deep-dark-navy: #0B132B;
+  --vibrant-royal-blue: #1D4ED8;
+  --medium-cornflower: #60A5FA;
+  --light-sky-blue: #93C5FD;
+
+  /* Premium Light Theme Colors */
+  --bg-gradient: radial-gradient(circle at 15% 15%, rgba(147, 197, 253, 0.35) 0%, transparent 45%),
+                 radial-gradient(circle at 85% 85%, rgba(96, 165, 250, 0.2) 0%, transparent 45%),
+                 linear-gradient(135deg, #F8FAFC 0%, #EEF4FF 100%);
+  --bg-color: #F4F7FC;
+
+  --glass-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(245, 249, 255, 0.75) 100%);
+  --glass-border: 1px solid rgba(29, 78, 216, 0.12);
+  --glass-border-hover: 1px solid rgba(29, 78, 216, 0.3);
+  --glass-blur: blur(25px) saturate(180%);
+  --glass-shadow: 0 12px 32px rgba(11, 19, 43, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+
+  --text-primary: #0B132B;
+  --text-secondary: #334155;
+  --text-muted: #64748B;
+
+  --accent-blue: #1D4ED8;
+  --accent-glow: 0 4px 20px rgba(29, 78, 216, 0.2);
+  --button-gradient: linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%);
+  --chart-gradient: linear-gradient(180deg, #60A5FA 0%, #1D4ED8 100%);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg-gradient: radial-gradient(circle at 20% 15%, rgba(29, 78, 216, 0.18) 0%, transparent 45%),
+                 radial-gradient(circle at 80% 80%, rgba(96, 165, 250, 0.08) 0%, transparent 45%),
+                 linear-gradient(180deg, #060b18 0%, #0B132B 100%);
+  --bg-color: #060b18;
+
+  --glass-bg: linear-gradient(135deg, rgba(20, 30, 60, 0.75) 0%, rgba(11, 19, 43, 0.5) 100%);
+  --glass-border: 1px solid rgba(147, 197, 253, 0.12);
+  --glass-border-hover: 1px solid rgba(96, 165, 250, 0.35);
+  --glass-blur: blur(25px) saturate(190%);
+  --glass-shadow: 0 12px 35px 0 rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+
+  --accent-blue: #1D4ED8;
+  --accent-glow: 0 4px 25px rgba(29, 78, 216, 0.5);
+  --button-gradient: linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%);
+  --chart-gradient: linear-gradient(180deg, #93C5FD 0%, #1D4ED8 100%);
+}

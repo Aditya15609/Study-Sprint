@@ -1,0 +1,272 @@
+.max-w-form { max-width: 750px; margin: 0 auto; }
+
+.form-header { margin-bottom: 2rem; }
+
+.header-tag {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    background: rgba(96, 165, 250, 0.15);
+    color: var(--medium-cornflower);
+    border-radius: 50px;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.75rem;
+}
+
+.form-header h3 { font-size: 1.75rem; font-weight: 800; margin-bottom: 0.5rem; }
+.form-header p { color: var(--text-secondary); font-size: 0.95rem; }
+
+.premium-form { display: flex; flex-direction: column; gap: 1.5rem; }
+
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+
+@media (max-width: 700px) { .form-row { grid-template-columns: 1fr; } }
+
+.form-group { display: flex; flex-direction: column; gap: 0.6rem; }
+.form-group label { font-size: 0.85rem; font-weight: 700; color: var(--text-secondary); letter-spacing: 0.02em; }
+
+.confidence-selector {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.conf-btn { flex: 1; position: relative; }
+
+.conf-btn input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+
+.conf-btn span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+    background: rgba(11, 19, 43, 0.4);
+    backdrop-filter: var(--glass-blur);
+    border: 1px solid rgba(147, 197, 253, 0.15);
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 800;
+    font-size: 1rem;
+    color: var(--text-primary);
+    transition: all 0.25s ease;
+}
+
+.conf-btn input:checked + span {
+    background: var(--vibrant-royal-blue);
+    border-color: var(--medium-cornflower);
+    color: white;
+    box-shadow: 0 0 20px rgba(29, 78, 216, 0.6);
+}
+
+.conf-btn span:hover {
+    border-color: var(--medium-cornflower);
+    background: rgba(96, 165, 250, 0.1);
+}
+
+[data-theme='light'] .conf-btn span {
+    background: rgba(255, 255, 255, 0.7);
+    border: 1px solid rgba(29, 78, 216, 0.15);
+}
+
+.form-footer { margin-top: 1rem; }
+
+.mt-2 { margin-top: 0.5rem; }
+
+.w-full { width: 100%; }
+
+.field-hint { font-size: 0.8rem; color: var(--text-muted); }
+
+.settings-card { display: flex; flex-direction: column; gap: 1.25rem; }
+.settings-card .btn-glow { align-self: flex-start; }
+
+.settings-section-title h3 {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--text-primary);
+}
+
+.settings-section-title p {
+    margin-top: 0.3rem;
+}
+
+/* Theme picker */
+.theme-options {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+    border: 0;
+    padding: 0;
+    margin: 0;
+    min-width: 0;
+}
+
+.theme-option {
+    position: relative;
+    cursor: pointer;
+    min-width: 0;
+}
+
+.theme-option input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.theme-option-body {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    height: 100%;
+    padding: 0.9rem 1rem;
+    border-radius: 14px;
+    border: 1px solid rgba(147, 197, 253, 0.16);
+    background: rgba(96, 165, 250, 0.06);
+    transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.theme-option:hover .theme-option-body {
+    border-color: var(--medium-cornflower);
+}
+
+.theme-option input:checked + .theme-option-body {
+    border-color: var(--medium-cornflower);
+    background: rgba(29, 78, 216, 0.22);
+    box-shadow: 0 0 0 1px rgba(96, 165, 250, 0.4), 0 10px 24px rgba(29, 78, 216, 0.22);
+}
+
+.theme-option input:focus-visible + .theme-option-body {
+    outline: 2px solid var(--medium-cornflower);
+    outline-offset: 2px;
+}
+
+.theme-option-icon {
+    font-size: 1.25rem;
+    line-height: 1;
+}
+
+.theme-option-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    min-width: 0;
+}
+
+.theme-option-text strong {
+    font-size: 0.9rem;
+    color: var(--text-primary);
+}
+
+.theme-option-text small {
+    font-size: 0.72rem;
+    line-height: 1.3;
+    color: var(--text-secondary);
+}
+
+.theme-option-check {
+    margin-left: auto;
+    font-weight: 800;
+    color: var(--medium-cornflower);
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.theme-option input:checked + .theme-option-body .theme-option-check {
+    opacity: 1;
+}
+
+[data-theme='light'] .theme-option-body {
+    background: rgba(29, 78, 216, 0.03);
+    border-color: rgba(29, 78, 216, 0.12);
+}
+
+[data-theme='light'] .theme-option input:checked + .theme-option-body {
+    background: rgba(29, 78, 216, 0.1);
+    border-color: var(--vibrant-royal-blue);
+}
+
+/* Destructive actions */
+.btn-danger {
+    align-self: flex-start;
+    padding: 0.85rem 1.5rem;
+    border-radius: 12px;
+    border: 1px solid rgba(239, 68, 68, 0.45);
+    background: rgba(239, 68, 68, 0.12);
+    color: #F87171;
+    font: inherit;
+    font-weight: 700;
+    font-size: 0.92rem;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-danger:hover {
+    background: rgba(239, 68, 68, 0.2);
+    border-color: rgba(239, 68, 68, 0.6);
+    transform: translateY(-1px);
+}
+
+[data-theme='light'] .btn-danger {
+    color: #B91C1C;
+    background: rgba(239, 68, 68, 0.07);
+}
+
+[data-theme='light'] .btn-danger:hover {
+    background: rgba(239, 68, 68, 0.13);
+}
+
+.btn-ghost {
+    padding: 0.8rem 1.4rem;
+    border-radius: 12px;
+    border: var(--glass-border);
+    background: transparent;
+    color: var(--text-primary);
+    font: inherit;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.btn-ghost:hover {
+    border-color: var(--medium-cornflower);
+    background: rgba(96, 165, 250, 0.08);
+}
+
+.danger-confirm {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    padding: 1rem 1.1rem;
+    border-radius: 14px;
+    border: 1px dashed rgba(239, 68, 68, 0.45);
+    background: rgba(239, 68, 68, 0.05);
+}
+
+.danger-confirm[hidden] {
+    display: none;
+}
+
+.danger-confirm p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.danger-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+@media (max-width: 700px) {
+    .theme-options {
+        grid-template-columns: 1fr;
+    }
+}
